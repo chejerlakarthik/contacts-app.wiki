@@ -1,1 +1,1 @@
-< [Home](https://github.com/chejerlakarthik/contacts-app/wiki)
+[< Home](https://github.com/chejerlakarthik/contacts-app/wiki)
